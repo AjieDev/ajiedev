@@ -1,4 +1,4 @@
-<h1 align="center"> <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="36"/>P, Welcome to my profile </h1>
+<h1 align="center"> Nothing much to show </h1>
 
 <p align="center"> 
     <img src="https://komarev.com/ghpvc/?username=AjieDev" alt="AjieDev"/>       
@@ -18,13 +18,13 @@
 </p>
 
 ##### NOW
-- 👁 Makes you restless
+- ❔ Mysterious
 
-[![jiecord](https://us1-cdn.liannovacommunity.qzz.io/cdn/img/public/personal/867303900884893727.png)](https://seretia.link/discord) <br />
-[![jiecordsrv](https://us1-cdn.liannovacommunity.qzz.io/cdn/img/public/ajiedevserver/server_stats.png)](https://seretia.link/discord)
+[![usercard](https://us1-cdn.liannovacommunity.qzz.io/cdn/img/public/personal/867303900884893727.png)](https://seretia.link/discord) <br />
+[![servercard](https://us1-cdn.liannovacommunity.qzz.io/cdn/img/public/ajiedevserver/server_stats.png)](https://seretia.link/discord)
 
 
-##### MY STATS
+##### GIT STATS
 
 ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AjieDev&theme=ocean_dark)
 ![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AjieDev&theme=ocean_dark) ![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AjieDev&theme=ocean_dark) 
