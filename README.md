@@ -3,13 +3,7 @@
 <p align="center"> 
     <img src="https://komarev.com/ghpvc/?username=AjieDev" alt="AjieDev"/>       
     <a href="https://github.com/AjieDev?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/AjieDev?color=4C1&logo=github"></a>
-<!---    <a href="https://github.com/AjieDev/AjieDev" target="_blank"><img alt="Profile_Update" src="https://img.shields.io/github/last-commit/AjieDev/ajiedev?label=Profile%20update&style=fflat-square"></a>
-</p> -->
 
-
-<!--- <h3 align="center"> 
-    <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="21"></a>Hello!, I'am Ajie - an Novice network engineer, im also like software development <img align="center" alt="GIF" width="30"  src="https://media.giphy.com/media/H6KusZ8pzxtyymblnE/giphy.gif" width="36"/>
-</h3> -->
 
 <p align="center">
   <a href="https://ajie.is-a.dev/">
@@ -35,7 +29,6 @@
     
 <p align="center">
     <a href="https://seretia.link/discord" target="_blank"><img alt="Discord Server" width="25px" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Discord.svg"></a>
- <!--   <a href="https://www.facebook.com/ajiedev.co" target="_blank"><img alt="Facebook" width="25px" src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg"></a> -->
     <a href="mailto:ajiedev@serenetia.com" target="_blank"><img alt="Gmail" width="25px" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Gmail.svg"></a> 
 </p>  
 </p>
